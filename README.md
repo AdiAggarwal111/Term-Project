@@ -1,2 +1,4 @@
 # Term-Project
-(Idea will go here)
+Our mission is to create a website that sells space oranges. Oranges. From Space. Two years ago, an asteroid crashed into Earth's core. Our team of researchers discovered the asteroid first and decided to harvest the seeds for our own space oranges. Our space oranges may be the key to saving the world.
+
+css color tokens: background, font family, radius, etc. Only five or six colors.
