@@ -1,0 +1,16 @@
+extends layout
+
+block vars
+  - var title = 'Page Not Found'
+  - var page = ''
+  - var basePath = '/'
+
+block content
+  section.section
+    .container
+      .panel-box.auth-box
+        p.section-tag Lost In Transit
+        h1.section-title(style="font-size: 26px; margin-bottom: 8px") 404 | Page Not Found
+        p.muted-text(style="margin-bottom: 24px") This page is not in orbit. It may have been moved, or the link was typed wrong.
+        a.btn.btn-orange.btn-full(href="/shop.html") Back to the Collection
+        a.btn.btn-full(href="/", style="margin-top: 10px") Return Home
