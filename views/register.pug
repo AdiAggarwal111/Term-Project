@@ -1,0 +1,36 @@
+extends layout
+
+block vars
+  - var title = 'Request Membership'
+  - var page = 'login'
+  - var basePath = ''
+
+block content
+  .container
+    .panel-box.auth-box
+      p.section-tag New Collector
+      h1.section-title(style="font-size: 26px; margin-bottom: 8px") Request Membership
+      p.muted-text(style="margin-bottom: 24px") Allocations are limited to 50 crates per launch window. Create an account to join the list.
+
+      form(action="profile.html", method="get")
+        .form-field
+          label(for="first") First Name
+          input#first(type="text", name="first", autocomplete="given-name", placeholder="Negin", required)
+
+        .form-field
+          label(for="last") Last Name
+          input#last(type="text", name="last", autocomplete="family-name", placeholder="Nahid", required)
+
+        .form-field
+          label(for="email") Client Email
+          input#email(type="email", name="email", autocomplete="email", placeholder="collector@estate.com", required)
+
+        .form-field
+          label(for="password") Password
+          input#password(type="password", name="password", autocomplete="new-password", placeholder="At least 8 characters", minlength="8", required)
+
+        button.btn.btn-orange.btn-full(type="submit") Request Access
+
+      p.muted-text(style="text-align: center; margin-top: 20px; font-size: 13px")
+        | Already a member? 
+        a(href="login.html", style="color: #ff6b1a; text-decoration: underline") Sign In

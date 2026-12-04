@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Membership | Orbital Grove</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner"><a class="nav-brand" href="index.html"><span class="brand-dot"></span><span>ORBITAL GROVE</span></a>
+        <input class="nav-toggle" id="nav-toggle" type="checkbox" aria-label="Toggle navigation">
+        <label class="menu-btn" for="nav-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="origin.html">Origin</a></li>
+          <li><a href="shop.html">Collection</a></li>
+          <li><a class="active" href="login.html">Member Access</a></li>
+          <li><a href="crate.html">Crate (1)</a></li>
+        </ul><a class="nav-launch-pill" href="shop.html">Next Harvest: Nov 24</a>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <div class="panel-box auth-box">
+          <p class="section-tag">New Collector</p>
+          <h1 class="section-title" style="font-size: 26px; margin-bottom: 8px">Request Membership</h1>
+          <p class="muted-text" style="margin-bottom: 24px">Allocations are limited to 50 crates per launch window. Create an account to join the list.</p>
+          <form action="profile.html" method="get">
+            <div class="form-field">
+              <label for="first">First Name</label>
+              <input id="first" type="text" name="first" autocomplete="given-name" placeholder="Negin" required>
+            </div>
+            <div class="form-field">
+              <label for="last">Last Name</label>
+              <input id="last" type="text" name="last" autocomplete="family-name" placeholder="Nahid" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Client Email</label>
+              <input id="email" type="email" name="email" autocomplete="email" placeholder="collector@estate.com" required>
+            </div>
+            <div class="form-field">
+              <label for="password">Password</label>
+              <input id="password" type="password" name="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required>
+            </div>
+            <button class="btn btn-orange btn-full" type="submit">Request Access</button>
+          </form>
+          <p class="muted-text" style="text-align: center; margin-top: 20px; font-size: 13px">Already a member? <a href="login.html" style="color: #ff6b1a; text-decoration: underline">Sign In</a></p>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner"><span>Orbital Grove 2026 | Team Term-Project 1 (Negin Nahid, Avia Levitt, Aditya Aggarwal)</span>
+        <div class="footer-links"><a href="origin.html">Origin &amp; Nutrition</a><a href="shop.html">Collection</a><a href="profile.html">Collector Profile</a><a href="login.html">Member Sign In</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
