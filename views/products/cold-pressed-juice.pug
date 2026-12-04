@@ -1,0 +1,43 @@
+extends ../layout
+
+block vars
+  - var title = 'Cold-Pressed Meteorite Juice'
+  - var page = 'shop'
+  - var basePath = '../'
+
+block content
+  .container
+    .breadcrumb
+      a(href="../shop.html") Collection
+      |  / 
+      span Cold-Pressed Meteorite Juice
+
+    .product-hero
+      .product-frame
+        img(src="../images/cold-pressed-juice.png", alt="Orbital Grove Cold-Pressed Meteorite Juice 750ml bottle")
+
+      div
+        p.card-category Cold-Pressed Juice
+        h1.section-title Cold-Pressed Meteorite Juice
+        .detail-price $480 / 750ml Bottle
+        p.detail-desc Pressed in orbit within 90 minutes of harvest strictly from our meteorite-seed oranges. Sealed in heavy glass with zero pasteurization or preservatives, delivering 184 mg of Vitamin C per 100g.
+
+        .allocation-box
+          strong Next Launch Window: Monday, Nov 24
+          span Order by Nov 21 at 5:00 PM PT. Chilled courier delivery within 48 hours.
+
+        a.btn.btn-orange.btn-full(href="../crate.html") Reserve Allocation
+
+        ul.specs-list
+          li
+            span Cultivar
+            strong 100% Meteorite Oranges
+          li
+            span Sweetness Grade
+            strong 20.2 Brix (Unpasteurized)
+          li
+            span Vitamin C
+            strong 184 mg per 100g
+          li
+            span Bottle Size
+            strong 750ml Heavy Glass Bottle

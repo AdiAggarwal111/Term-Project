@@ -1,0 +1,43 @@
+extends ../layout
+
+block vars
+  - var title = '6-Count Collector Case'
+  - var page = 'shop'
+  - var basePath = '../'
+
+block content
+  .container
+    .breadcrumb
+      a(href="../shop.html") Collection
+      |  / 
+      span 6-Count Collector Case
+
+    .product-hero
+      .product-frame
+        img(src="../images/luxury-crate.jpg", alt="6-Count Collector Case of Meteorite Oranges")
+
+      div
+        p.card-category Collector Case
+        h1.section-title 6-Count Collector Case
+        .detail-price $850 / 6 Meteorite Oranges
+        p.detail-desc Six whole meteorite oranges nestled in a custom dark cedar and brushed-titanium presentation case. Grown in microgravity and harvested the morning of your scheduled Monday launch window.
+
+        .allocation-box
+          strong Next Launch Window: Monday, Nov 24
+          span Order by Nov 21 at 5:00 PM PT. Delivered within 48 hours of splashdown.
+
+        a.btn.btn-orange.btn-full(href="../crate.html") Reserve Allocation
+
+        ul.specs-list
+          li
+            span Cultivar
+            strong Original Meteorite Seed Line
+          li
+            span Sweetness Grade
+            strong 19.8 Brix
+          li
+            span Nutrition Profile
+            strong 3.4x Antioxidants
+          li
+            span Case Size
+            strong 6 Whole Oranges (Cedar Case)

@@ -1,0 +1,43 @@
+extends ../layout
+
+block vars
+  - var title = '12-Count Estate Crate'
+  - var page = 'shop'
+  - var basePath = '../'
+
+block content
+  .container
+    .breadcrumb
+      a(href="../shop.html") Collection
+      |  / 
+      span 12-Count Estate Crate
+
+    .product-hero
+      .product-frame
+        img(src="../images/estate-crate-12.png", alt="12-Count Estate Crate twin cases")
+
+      div
+        p.card-category Estate Crate
+        h1.section-title 12-Count Estate Crate
+        .detail-price $2,400 / 12 Meteorite Oranges
+        p.detail-desc Our flagship twin-case harvest allocation for private residences and dinner tables. Includes two matched 6-count cedar cases (12 meteorite oranges total) with complimentary private courier delivery.
+
+        .allocation-box
+          strong Next Launch Window: Monday, Nov 24
+          span Order by Nov 21 at 5:00 PM PT. Complimentary private courier included.
+
+        a.btn.btn-orange.btn-full(href="../crate.html") Reserve Allocation
+
+        ul.specs-list
+          li
+            span Cultivar
+            strong Original Meteorite Seed Line
+          li
+            span Sweetness Grade
+            strong 19.8 to 21.0 Brix
+          li
+            span Contents
+            strong 12 Oranges (Twin 6-Count Cases)
+          li
+            span Courier
+            strong Complimentary Private Delivery

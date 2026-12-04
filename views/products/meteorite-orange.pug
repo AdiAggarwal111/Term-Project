@@ -1,0 +1,43 @@
+extends ../layout
+
+block vars
+  - var title = 'Meteorite Orange (Single Specimen)'
+  - var page = 'shop'
+  - var basePath = '../'
+
+block content
+  .container
+    .breadcrumb
+      a(href="../shop.html") Collection
+      |  / 
+      span Meteorite Orange (Single)
+
+    .product-hero
+      .product-frame
+        img(src="../images/meteorite-orange.jpg", alt="Meteorite Orange beside meteorite fragment")
+
+      div
+        p.card-category Single Specimen
+        h1.section-title Meteorite Orange (Single)
+        .detail-price $180 / 1-Count Tasting Box
+        p.detail-desc A single meteorite-seed orange grown in orbit microgravity. Without gravity pulling moisture downward, every segment develops dense juice cells, deep crimson-orange color, and over 3x the antioxidants of regular fruit.
+
+        .allocation-box
+          strong Next Launch Window: Monday, Nov 24
+          span Order by Nov 21 at 5:00 PM PT. Delivered within 48 hours of splashdown.
+
+        a.btn.btn-orange.btn-full(href="../crate.html") Reserve Allocation
+
+        ul.specs-list
+          li
+            span Cultivar
+            strong Original Meteorite Seed Line
+          li
+            span Sweetness Grade
+            strong 19.8 Brix (vs 11 Earth avg)
+          li
+            span Nutrition Profile
+            strong 3.4x Antioxidants
+          li
+            span Presentation
+            strong 1 Orange in Individual Cedar Pod

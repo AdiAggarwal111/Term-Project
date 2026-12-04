@@ -1,0 +1,66 @@
+extends layout
+
+block vars
+  - var title = 'The Collection'
+  - var page = 'shop'
+  - var basePath = ''
+
+block content
+  section.section
+    .container
+      .section-header
+        div
+          p.section-tag Single Meteorite Cultivar
+          h1.section-title The Collection
+          p.hero-copy(style="margin-top: 10px; margin-bottom: 0") Five ways to order our meteorite-seed oranges, cold-pressed juice, crates, and monthly harvest allocations.
+
+      .card-grid-3
+        a.luxury-card(href="products/meteorite-orange.html")
+          img(src="images/meteorite-orange.jpg", alt="Single Meteorite Orange specimen")
+          .card-body
+            span.card-category Single Specimen
+            h2.card-title Meteorite Orange (Single)
+            p.card-desc 1-Count Tasting Box | 19.8 Brix
+            .card-footer
+              span.price-tag $180
+              span.card-action View Details
+
+        a.luxury-card(href="products/cold-pressed-juice.html")
+          img(src="images/cold-pressed-juice.png", alt="Cold-Pressed Meteorite Juice 750ml Bottle")
+          .card-body
+            span.card-category Cold-Pressed Juice
+            h2.card-title Cold-Pressed Meteorite Juice
+            p.card-desc 750ml Glass Bottle | Unpasteurized
+            .card-footer
+              span.price-tag $480
+              span.card-action View Details
+
+        a.luxury-card(href="products/collector-case.html")
+          img(src="images/luxury-crate.jpg", alt="6-Count Collector Case")
+          .card-body
+            span.card-category Collector Case
+            h2.card-title 6-Count Collector Case
+            p.card-desc 6 Meteorite Oranges | Cedar Case
+            .card-footer
+              span.price-tag $850
+              span.card-action View Details
+
+        a.luxury-card(href="products/estate-crate.html")
+          img(src="images/estate-crate-12.png", alt="12-Count Estate Crate")
+          .card-body
+            span.card-category Estate Crate
+            h2.card-title 12-Count Estate Crate
+            p.card-desc 12 Meteorite Oranges (Twin Cases)
+            .card-footer
+              span.price-tag $2,400
+              span.card-action View Details
+
+        a.luxury-card(href="products/monthly-vault.html")
+          img(src="images/vault-membership.png", alt="Monthly Orbital Subscription")
+          .card-body
+            span.card-category Monthly Subscription
+            h2.card-title Monthly Orbital Vault
+            p.card-desc Monthly 12-Count Crate + 2 Bottles
+            .card-footer
+              span.price-tag $3,800 / mo
+              span.card-action View Details

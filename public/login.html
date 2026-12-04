@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Access | Orbital Grove</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner"><a class="nav-brand" href="index.html"><span class="brand-dot"></span><span>ORBITAL GROVE</span></a>
+        <input class="nav-toggle" id="nav-toggle" type="checkbox" aria-label="Toggle navigation">
+        <label class="menu-btn" for="nav-toggle">Menu</label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="origin.html">Origin</a></li>
+          <li><a href="shop.html">Collection</a></li>
+          <li><a class="active" href="login.html">Member Access</a></li>
+          <li><a href="crate.html">Crate (1)</a></li>
+        </ul><a class="nav-launch-pill" href="shop.html">Next Harvest: Nov 24</a>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <div class="panel-box auth-box">
+          <p class="section-tag">Private Client Portal</p>
+          <h1 class="section-title" style="font-size: 26px; margin-bottom: 8px">Member Access</h1>
+          <p class="muted-text" style="margin-bottom: 24px">Sign in to manage your orbital orange allocations, launch windows, and deliveries.</p>
+          <form action="profile.html" method="get">
+            <div class="form-field">
+              <label for="email">Client Email</label>
+              <input id="email" type="email" name="email" autocomplete="email" placeholder="collector@estate.com" required>
+            </div>
+            <div class="form-field">
+              <label for="password">Password</label>
+              <input id="password" type="password" name="password" autocomplete="current-password" placeholder="Enter password" required>
+            </div>
+            <button class="btn btn-orange btn-full" type="submit">Enter Vault</button>
+          </form>
+          <p class="muted-text" style="text-align: center; margin-top: 20px; font-size: 13px">Want to view the collector profile directly? <a href="profile.html" style="color: #ff6b1a; text-decoration: underline">Open Profile</a></p>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner"><span>Orbital Grove 2026 | Team Term-Project 1 (Negin Nahid, Avia Levitt, Aditya Aggarwal)</span>
+        <div class="footer-links"><a href="origin.html">Origin &amp; Nutrition</a><a href="shop.html">Collection</a><a href="profile.html">Collector Profile</a><a href="login.html">Member Sign In</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

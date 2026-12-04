@@ -1,0 +1,85 @@
+extends layout
+
+block vars
+  - var title = 'Oranges From Beyond Earth'
+  - var page = 'home'
+  - var basePath = ''
+
+block content
+  section.hero
+    .container.hero-grid
+      div
+        p.hero-eyebrow Asteroid Seed Harvest / Allocation Open
+        h1.hero-title
+          | Oranges
+          br
+          | From Beyond
+          br
+          | Earth.
+        p.hero-copy Grown from citrus seeds found inside a meteorite that landed on Earth. Better taste, way more nutrients, and strictly limited to 50 crates per launch window.
+        .hero-actions
+          a.btn.btn-orange(href="shop.html") Explore Collection
+          a.btn(href="origin.html") Our Story
+
+      .hero-planet
+        img(src="images/hero-planet.png", alt="Glowing orange planet in dark space")
+
+  section.stats-bar
+    .stat-item
+      .stat-value 3.4x
+      .stat-label Antioxidant Density vs Earth Oranges
+    .stat-item
+      .stat-value 0.00G
+      .stat-label Grown in Orbit Microgravity
+    .stat-item
+      .stat-value 50
+      .stat-label Numbered Crates Per Launch
+
+  section.section
+    .container
+      .section-header
+        div
+          p.section-tag Current Harvest
+          h2.section-title Select Releases
+        a.btn(href="shop.html") View All 5
+
+      .card-grid-3
+        a.luxury-card(href="products/collector-case.html")
+          img(src="images/luxury-crate.jpg", alt="6-Count Collector Case of Meteorite Oranges")
+          .card-body
+            span.card-category Fresh Fruit
+            h3.card-title 6-Count Collector Case
+            p.card-desc Six Meteorite Oranges in Cedar Case
+            .card-footer
+              span.price-tag $850
+              span.card-action Reserve
+
+        a.luxury-card(href="products/cold-pressed-juice.html")
+          img(src="images/cold-pressed-juice.png", alt="Cold-Pressed Meteorite Juice 750ml Bottle")
+          .card-body
+            span.card-category Cold-Pressed Juice
+            h3.card-title Cold-Pressed Meteorite Juice
+            p.card-desc 750ml Glass Bottle
+            .card-footer
+              span.price-tag $480
+              span.card-action Reserve
+
+        a.luxury-card(href="products/estate-crate.html")
+          img(src="images/estate-crate-12.png", alt="12-Count Estate Crate with two open cases")
+          .card-body
+            span.card-category Estate Crate
+            h3.card-title 12-Count Estate Crate
+            p.card-desc Twelve Meteorite Oranges (Twin Cases)
+            .card-footer
+              span.price-tag $2,400
+              span.card-action Reserve
+
+  section.section
+    .container.card-grid-2
+      div
+        p.section-tag Why Space Changes Everything
+        h2.section-title One Meteorite Seed Line. Grown Without Gravity.
+        p.hero-copy(style="margin-top: 14px") When a fallen meteorite carried dormant citrus seeds to Earth, scientists noticed the fruit grew completely differently. Cultivating them back in orbit stops water from pooling at the bottom of the tree, making every orange noticeably sweeter and far healthier than anything grown in soil.
+        a.btn(href="origin.html") Read About the Oranges
+      div
+        img(src="images/meteorite-orange.jpg", alt="Sliced meteorite orange next to a dark meteorite rock", style="border: 1px solid rgba(255,255,255,0.15)")

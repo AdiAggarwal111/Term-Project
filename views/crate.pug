@@ -1,0 +1,40 @@
+extends layout
+
+block vars
+  - var title = 'Your Crate'
+  - var page = 'crate'
+  - var basePath = ''
+
+block content
+  section.section
+    .container
+      p.section-tag Private Reservation
+      h1.section-title(style="margin-bottom: 28px") Your Launch Crate
+
+      .card-grid-2(style="align-items: start")
+        .panel-box
+          .order-row(style="padding-top: 0")
+            div
+              span.card-category Estate Crate
+              h2.card-title 12-Count Estate Crate
+              p.muted-text Twelve Meteorite Oranges (Twin Cases) | Window Nov 24
+            strong.price-tag $2,400
+
+          .allocation-box(style="margin-bottom: 0")
+            strong Scheduled Launch: Monday, Nov 24
+            span Harvested the morning of launch. Private courier delivery is included on orders over $2,000.
+
+        .panel-box
+          h2.card-title(style="margin-bottom: 16px") Order Summary
+          ul.specs-list(style="margin-top: 0")
+            li
+              span Crate Subtotal
+              strong $2,400.00
+            li
+              span Re-Entry &amp; Private Courier
+              strong Free
+            li
+              span Total Reservation
+              strong(style="color: #ff6b1a; font-size: 18px") $2,400.00
+          a.btn.btn-orange.btn-full(href="profile.html") Confirm Allocation
+          a.btn.btn-full(href="shop.html", style="margin-top: 10px") Back to Collection

@@ -1,0 +1,69 @@
+extends layout
+
+block vars
+  - var title = 'Origin & Nutrition'
+  - var page = 'origin'
+  - var basePath = ''
+
+block content
+  section.section
+    .container.card-grid-2
+      div
+        p.section-tag The Origin &amp; Science
+        h1.hero-title(style="font-size: 48px") Seeds From Outer Space.
+        p.hero-copy(style="margin-top: 14px") Everything started when a meteorite landed carrying preserved citrus seeds from outside our solar system. Instead of farming them in regular soil, we brought the trees back to orbital greenhouses where they belong. The result is an orange with deeper color, natural sweetness, and over three times the vitamins of normal fruit.
+        a.btn.btn-orange(href="shop.html") Reserve Next Launch
+      div
+        img(src="images/meteorite-orange.jpg", alt="Meteorite fragment and space blood orange", style="border: 1px solid rgba(255,255,255,0.16)")
+
+  section.section
+    .container
+      p.section-tag Health &amp; Quality Comparison
+      h2.section-title Regular Earth Oranges vs Orbital Grove
+
+      .table-wrap
+        table.data-table
+        thead
+          tr
+            th What We Measure
+            th Normal Earth Orange
+            th Orbital Grove Space Orange
+        tbody
+          tr
+            td Sweetness (Brix Level)
+            td 10 to 12 Brix
+            td.highlight-cell 19.4 to 21.5 Brix
+          tr
+            td Antioxidant Level
+            td Standard (1x)
+            td.highlight-cell 3.4x to 4.1x Higher
+          tr
+            td Vitamin C Content
+            td 53 mg per 100g
+            td.highlight-cell 184 mg per 100g
+          tr
+            td Growing Environment
+            td Open soil, weather, pesticides
+            td.highlight-cell Clean orbital hydroponic bays (0.00G)
+          tr
+            td Delivery Schedule
+            td Stored in warehouses for weeks
+            td.highlight-cell Picked morning of Monday launch window
+
+  section.section
+    .container
+      p.section-tag Shipping Logistics
+      h2.section-title How Every Crate Gets to Your Door
+      .card-grid-3(style="margin-top: 28px")
+        .panel-box
+          p.card-category Step 01
+          h3.card-title Bi-Weekly Launch Window
+          p.card-desc Orders do not ship every day. Every crate is locked into our Monday orbital resupply window.
+        .panel-box
+          p.card-category Step 02
+          h3.card-title Harvested Fresh in Orbit
+          p.card-desc Oranges stay on the tree until launch morning, then get packed into chilled cedar cases.
+        .panel-box
+          p.card-category Step 03
+          h3.card-title Private Ground Delivery
+          p.card-desc After Pacific splashdown, private temperature-controlled couriers bring your crate straight to your door within 48 hours.

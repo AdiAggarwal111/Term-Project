@@ -1,0 +1,43 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    block vars
+    title= title ? title + ' | Orbital Grove' : 'Orbital Grove'
+    link(rel="stylesheet", href=basePath + 'css/style.css')
+  body
+    header.navbar
+      .container.nav-inner
+        a.nav-brand(href=basePath + 'index.html')
+          span.brand-dot
+          span ORBITAL GROVE
+
+        input#nav-toggle.nav-toggle(type="checkbox", aria-label="Toggle navigation")
+        label.menu-btn(for="nav-toggle") Menu
+
+        ul.nav-links
+          li
+            a(href=basePath + 'index.html', class=(page === 'home' ? 'active' : '')) Home
+          li
+            a(href=basePath + 'origin.html', class=(page === 'origin' ? 'active' : '')) Origin
+          li
+            a(href=basePath + 'shop.html', class=(page === 'shop' ? 'active' : '')) Collection
+          li
+            a(href=basePath + 'login.html', class=(page === 'login' ? 'active' : '')) Member Access
+          li
+            a(href=basePath + 'crate.html', class=(page === 'crate' ? 'active' : '')) Crate (1)
+
+        a.nav-launch-pill(href=basePath + 'shop.html') Next Harvest: Nov 24
+
+    main
+      block content
+
+    footer.footer
+      .container.footer-inner
+        span Orbital Grove 2026 | Team Term-Project 1 (Negin Nahid, Avia Levitt, Aditya Aggarwal)
+        .footer-links
+          a(href=basePath + 'origin.html') Origin &amp; Nutrition
+          a(href=basePath + 'shop.html') Collection
+          a(href=basePath + 'profile.html') Collector Profile
+          a(href=basePath + 'login.html') Member Sign In

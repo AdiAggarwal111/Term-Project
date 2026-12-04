@@ -1,0 +1,28 @@
+extends layout
+
+block vars
+  - var title = 'Member Access'
+  - var page = 'login'
+  - var basePath = ''
+
+block content
+  .container
+    .panel-box.auth-box
+      p.section-tag Private Client Portal
+      h1.section-title(style="font-size: 26px; margin-bottom: 8px") Member Access
+      p.muted-text(style="margin-bottom: 24px") Sign in to manage your orbital orange allocations, launch windows, and deliveries.
+
+      form(action="profile.html", method="get")
+        .form-field
+          label(for="email") Client Email
+          input#email(type="email", name="email", autocomplete="email", placeholder="collector@estate.com", required)
+
+        .form-field
+          label(for="password") Password
+          input#password(type="password", name="password", autocomplete="current-password", placeholder="Enter password", required)
+
+        button.btn.btn-orange.btn-full(type="submit") Enter Vault
+
+      p.muted-text(style="text-align: center; margin-top: 20px; font-size: 13px")
+        | Want to view the collector profile directly? 
+        a(href="profile.html", style="color: #ff6b1a; text-decoration: underline") Open Profile

@@ -1,0 +1,50 @@
+extends layout
+
+block vars
+  - var title = 'Collector Profile'
+  - var page = 'login'
+  - var basePath = ''
+
+block content
+  section.section
+    .container
+      .section-header
+        div
+          p.section-tag Private Collector Account
+          h1.section-title Welcome, Aditya Aggarwal
+        a.btn(href="login.html") Sign Out
+
+      .card-grid-2(style="align-items: start")
+        .panel-box
+          p.card-category Active Launch Allocations
+          h2.card-title(style="margin-bottom: 18px") Order History
+
+          .order-row
+            div
+              span.badge-orange In Orbit / Window Nov 24
+              h3(style="margin-top: 8px; font-size: 17px") Order #OG-904 - 12-Count Estate Crate
+              p.muted-text(style="font-size: 13px") Twelve Meteorite Oranges (Twin Cases)
+            strong.price-tag $2,400
+
+          .order-row
+            div
+              span.muted-text(style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase") Delivered - Oct 27
+              h3(style="margin-top: 6px; font-size: 17px") Order #OG-812 - Cold-Pressed Meteorite Juice
+              p.muted-text(style="font-size: 13px") 750ml Glass Bottle
+            strong.price-tag $480
+
+        .panel-box
+          p.card-category Membership &amp; Shipping
+          h2.card-title(style="margin-bottom: 14px") Monthly Orbital Vault
+          p.muted-text(style="margin-bottom: 18px") Active Tier: $3,800 / mo | Dedicated Tree #04 (Greenhouse C)
+          ul.specs-list
+            li
+              span Delivery Address
+              strong 1600 Holloway Ave, SF
+            li
+              span Next Splashdown
+              strong Nov 26, 2026
+            li
+              span Client Support
+              strong hello@orbitalgrove.com
+          a.btn.btn-orange.btn-full(href="shop.html") Add to Next Launch
