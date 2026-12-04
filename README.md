@@ -46,9 +46,3 @@ public/            everything the browser loads directly
 | `/profile.html` | Collector profile |
 | `/crate.html` | Crate and order summary |
 | anything else | 404 page |
-
-## Notes
-
-The artwork in `public/images/` is drawn as SVG so it stays sharp at any size
-and the files stay small. Nothing is saved yet, the forms link to pages instead
-of a database, and the crate contents are written into the templates.
