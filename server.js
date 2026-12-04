@@ -1,11 +1,19 @@
 const express = require('express');
 const path = require('path');
+const nextLaunchWindow = require('./data/launch-window');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.set('view engine', 'pug');
 app.set('views', path.join(__dirname, 'views'));
+
+// Work out the launch window dates fresh on every request so they never
+// fall into the past. Every template can read them.
+app.use((req, res, next) => {
+  Object.assign(res.locals, nextLaunchWindow());
+  next();
+});
 
 // Every page on the site. build.js uses this same list.
 const pages = [
