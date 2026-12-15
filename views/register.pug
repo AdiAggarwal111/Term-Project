@@ -12,7 +12,10 @@ block content
       h1.section-title(style="font-size: 26px; margin-bottom: 8px") Request Membership
       p.muted-text(style="margin-bottom: 24px") Allocations are limited to 50 crates per launch window. Create an account to join the list.
 
-      form(action="profile.html", method="get")
+      if formError
+        p.form-error= formError
+
+      form(action="/register", method="post")
         .form-field
           label(for="first") First Name
           input#first(type="text", name="first", autocomplete="given-name", placeholder="Negin", required)

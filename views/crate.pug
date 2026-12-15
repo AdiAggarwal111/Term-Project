@@ -11,30 +11,57 @@ block content
       p.section-tag Private Reservation
       h1.section-title(style="margin-bottom: 28px") Your Launch Crate
 
-      .card-grid-2(style="align-items: start")
+      if items.length === 0
         .panel-box
-          .order-row(style="padding-top: 0")
-            div
-              span.card-category Estate Crate
-              h2.card-title 12-Count Estate Crate
-              p.muted-text Twelve Meteorite Oranges (Twin Cases) | Window #{launchShort}
-            strong.price-tag $2,400
+          h2.card-title(style="margin-bottom: 10px") Your crate is empty
+          p.muted-text(style="margin-bottom: 20px") Nothing is reserved for the #{launchShort} window yet.
+          a.btn.btn-orange(href="shop.html") Browse the Collection
+      else
+        .card-grid-2(style="align-items: start")
+          .panel-box
+            each item, i in items
+              .order-row(class=(i === 0 ? 'first-row' : ''))
+                div
+                  span.card-category= item.category
+                  h2.card-title= item.name
+                  p.muted-text #{item.description} | Window #{launchShort}
 
-          .allocation-box(style="margin-bottom: 0")
-            strong Scheduled Launch: #{launchDay}
-            span Harvested the morning of launch. Private courier delivery is included on orders over $2,000.
+                  form.qty-form(action="/cart/update", method="post")
+                    input(type="hidden", name="slug", value=item.slug)
+                    label(for="qty-" + item.slug) Qty
+                    input(id="qty-" + item.slug, type="number", name="quantity", value=item.quantity, min="1", max="99")
+                    button.btn-link(type="submit") Update
 
-        .panel-box
-          h2.card-title(style="margin-bottom: 16px") Order Summary
-          ul.specs-list(style="margin-top: 0")
-            li
-              span Crate Subtotal
-              strong $2,400.00
-            li
-              span Re-Entry &amp; Private Courier
-              strong Free
-            li
-              span Total Reservation
-              strong(style="color: #ff6b1a; font-size: 18px") $2,400.00
-          a.btn.btn-orange.btn-full(href="profile.html") Confirm Allocation
-          a.btn.btn-full(href="shop.html", style="margin-top: 10px") Back to Collection
+                  form(action="/cart/remove", method="post", style="display: inline")
+                    input(type="hidden", name="slug", value=item.slug)
+                    button.btn-link.btn-link-danger(type="submit") Remove
+
+                div(style="text-align: right")
+                  strong.price-tag= money(item.line_cents)
+                  if item.quantity > 1
+                    p.muted-text(style="font-size: 12px; margin-top: 4px") #{item.quantity} x #{money(item.price_cents)}
+
+            .allocation-box(style="margin-bottom: 0")
+              strong Scheduled Launch: #{launchDay}
+              span Harvested the morning of launch. Private courier delivery is included on orders over $2,000.
+
+          .panel-box
+            h2.card-title(style="margin-bottom: 16px") Order Summary
+            ul.specs-list(style="margin-top: 0")
+              li
+                span Items
+                strong= cartCount
+              li
+                span Crate Subtotal
+                strong= money(totalCents)
+              li
+                span Re-Entry &amp; Private Courier
+                strong Free
+              li
+                span Total Reservation
+                strong(style="color: #ff6b1a; font-size: 18px")= money(totalCents)
+            a.btn.btn-orange.btn-full(href="profile.html") Confirm Allocation
+            a.btn.btn-full(href="shop.html", style="margin-top: 10px") Back to Collection
+
+            form(action="/cart/clear", method="post", style="margin-top: 10px")
+              button.btn.btn-full(type="submit") Empty Crate
