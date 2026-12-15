@@ -19,14 +19,16 @@ block content
       div
         p.card-category Monthly Subscription
         h1.section-title Monthly Orbital Vault
-        .detail-price $3,800 / month
+        .detail-price #{moneyShort(product.price_cents)} / month
         p.detail-desc Guaranteed priority slot on the first Monday orbital launch every month. Includes one 12-Count Estate Crate and two 750ml bottles of Cold-Pressed Meteorite Juice delivered directly to your estate.
 
         .allocation-box
           strong Ships Every First Monday Launch
           span Guaranteed harvest slot with a dedicated tree tagged in Orbital Greenhouse C.
 
-        a.btn.btn-orange.btn-full(href="../crate.html") Reserve Subscription
+        form(action="/cart/add", method="post")
+          input(type="hidden", name="slug", value=product.slug)
+          button.btn.btn-orange.btn-full(type="submit") Reserve Subscription
 
         ul.specs-list
           li

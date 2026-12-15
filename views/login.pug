@@ -12,7 +12,10 @@ block content
       h1.section-title(style="font-size: 26px; margin-bottom: 8px") Member Access
       p.muted-text(style="margin-bottom: 24px") Sign in to manage your orbital orange allocations, launch windows, and deliveries.
 
-      form(action="profile.html", method="get")
+      if formError
+        p.form-error= formError
+
+      form(action="/login", method="post")
         .form-field
           label(for="email") Client Email
           input#email(type="email", name="email", autocomplete="email", placeholder="collector@estate.com", required)
@@ -26,7 +29,3 @@ block content
       p.muted-text(style="text-align: center; margin-top: 20px; font-size: 13px")
         | Not a member yet? 
         a(href="register.html", style="color: #ff6b1a; text-decoration: underline") Request Membership
-
-      p.muted-text(style="text-align: center; margin-top: 8px; font-size: 13px")
-        | Want to view the collector profile directly? 
-        a(href="profile.html", style="color: #ff6b1a; text-decoration: underline") Open Profile

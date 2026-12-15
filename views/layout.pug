@@ -23,14 +23,21 @@ html(lang="en")
             a(href=basePath + 'origin.html', class=(page === 'origin' ? 'active' : '')) Origin
           li
             a(href=basePath + 'shop.html', class=(page === 'shop' ? 'active' : '')) Collection
+          if currentUser
+            li
+              a(href=basePath + 'profile.html', class=(page === 'profile' ? 'active' : '')) #{currentUser.first_name}
+          else
+            li
+              a(href=basePath + 'login.html', class=(page === 'login' ? 'active' : '')) Member Access
           li
-            a(href=basePath + 'login.html', class=(page === 'login' ? 'active' : '')) Member Access
-          li
-            a(href=basePath + 'crate.html', class=(page === 'crate' ? 'active' : '')) Crate (1)
+            a(href=basePath + 'crate.html', class=(page === 'crate' ? 'active' : '')) Crate (#{cartCount})
 
         a.nav-launch-pill(href=basePath + 'shop.html') Next Harvest: #{launchShort}
 
     main
+      if notice
+        .container
+          p.flash-notice= notice
       block content
 
     footer.footer
@@ -40,4 +47,7 @@ html(lang="en")
           a(href=basePath + 'origin.html') Origin &amp; Nutrition
           a(href=basePath + 'shop.html') Collection
           a(href=basePath + 'profile.html') Collector Profile
-          a(href=basePath + 'login.html') Member Sign In
+          if currentUser
+            a(href=basePath + 'crate.html') Your Crate
+          else
+            a(href=basePath + 'login.html') Member Sign In

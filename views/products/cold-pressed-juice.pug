@@ -19,14 +19,16 @@ block content
       div
         p.card-category Cold-Pressed Juice
         h1.section-title Cold-Pressed Meteorite Juice
-        .detail-price $480 / 750ml Bottle
+        .detail-price #{moneyShort(product.price_cents)} / 750ml Bottle
         p.detail-desc Pressed in orbit within 90 minutes of harvest strictly from our meteorite-seed oranges. Sealed in heavy glass with zero pasteurization or preservatives, delivering 184 mg of Vitamin C per 100g.
 
         .allocation-box
           strong Next Launch Window: #{launchDay}
           span Order by #{orderBy} at 5:00 PM PT. Chilled courier delivery within 48 hours.
 
-        a.btn.btn-orange.btn-full(href="../crate.html") Reserve Allocation
+        form(action="/cart/add", method="post")
+          input(type="hidden", name="slug", value=product.slug)
+          button.btn.btn-orange.btn-full(type="submit") Reserve Allocation
 
         ul.specs-list
           li

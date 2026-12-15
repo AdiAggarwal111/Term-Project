@@ -2,7 +2,7 @@ extends layout
 
 block vars
   - var title = 'Collector Profile'
-  - var page = 'login'
+  - var page = 'profile'
   - var basePath = ''
 
 block content
@@ -11,33 +11,46 @@ block content
       .section-header
         div
           p.section-tag Private Collector Account
-          h1.section-title Welcome, Aditya Aggarwal
-        a.btn(href="login.html") Sign Out
+          h1.section-title Welcome, #{user.first_name} #{user.last_name}
+        form(action="/logout", method="post")
+          button.btn(type="submit") Sign Out
 
       .card-grid-2(style="align-items: start")
         .panel-box
           p.card-category Active Launch Allocations
-          h2.card-title(style="margin-bottom: 18px") Order History
+          h2.card-title(style="margin-bottom: 18px") Current Reservation
 
-          .order-row
-            div
-              span.badge-orange In Orbit / Window #{launchShort}
-              h3(style="margin-top: 8px; font-size: 17px") Order #OG-904 - 12-Count Estate Crate
-              p.muted-text(style="font-size: 13px") Twelve Meteorite Oranges (Twin Cases)
-            strong.price-tag $2,400
+          if items.length === 0
+            p.muted-text(style="margin-bottom: 18px") You have nothing reserved for the #{launchShort} window yet.
+            a.btn.btn-orange(href="shop.html") Browse the Collection
+          else
+            each item in items
+              .order-row
+                div
+                  span.badge-orange In Orbit / Window #{launchShort}
+                  h3(style="margin-top: 8px; font-size: 17px")= item.name
+                  p.muted-text(style="font-size: 13px") #{item.description} | Qty #{item.quantity}
+                strong.price-tag= money(item.line_cents)
 
-          .order-row
-            div
-              span.muted-text(style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase") Delivered - #{lastDelivered}
-              h3(style="margin-top: 6px; font-size: 17px") Order #OG-812 - Cold-Pressed Meteorite Juice
-              p.muted-text(style="font-size: 13px") 750ml Glass Bottle
-            strong.price-tag $480
+            .order-row
+              div
+                h3(style="font-size: 17px") Total Reservation
+                p.muted-text(style="font-size: 13px") #{cartCount} item#{cartCount === 1 ? '' : 's'} in your crate
+              strong.price-tag(style="color: #ff6b1a")= money(totalCents)
+
+            a.btn.btn-orange.btn-full(href="crate.html", style="margin-top: 18px") Review Crate
 
         .panel-box
           p.card-category Membership &amp; Shipping
           h2.card-title(style="margin-bottom: 14px") Monthly Orbital Vault
           p.muted-text(style="margin-bottom: 18px") Active Tier: $3,800 / mo | Dedicated Tree #04 (Greenhouse C)
           ul.specs-list
+            li
+              span Account Email
+              strong= user.email
+            li
+              span Member Since
+              strong= user.created_at.slice(0, 10)
             li
               span Delivery Address
               strong 1600 Holloway Ave, SF
