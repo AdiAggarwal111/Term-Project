@@ -1,0 +1,13 @@
+# Deploy settings for Render. The free plan has no disk, so the database
+# file starts over whenever the service restarts or spins down.
+services:
+  - type: web
+    name: orbital-grove
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      # Render fills this in, so the signing key is not the dev default.
+      - key: SESSION_SECRET
+        generateValue: true
