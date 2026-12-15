@@ -8,8 +8,9 @@ Visual Language(css color tokens): background, font family, radius, etc. Only fi
 
 ## Running the site
 
-You need Node.js installed. Nothing else has to be set up by hand, because the
-database file builds itself the first time the server starts.
+You need Node.js 22 or newer, which you can check with `node -v`. Nothing else
+has to be set up by hand, because the database file builds itself the first
+time the server starts.
 
 ```
 npm install
