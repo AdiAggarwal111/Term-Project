@@ -25,24 +25,32 @@ If port 3000 is already taken, start it somewhere else with
 Express renders the Pug templates in `views/` on every request, so a change to
 a template shows up as soon as you refresh.
 
-## Sharing a live link
+## Live site
 
-The site runs on your own machine, so there is no public address by default.
-To hand somebody a link without deploying anything, open a tunnel to the
-server in a second terminal while `npm start` is running:
+https://orbital-grove-0q5f.onrender.com
+
+Deployed on Render, which reads `render.yaml` for the build command, the start
+command and the session secret, so there is nothing to configure by hand.
+
+Two things about the free plan. The first visit after fifteen idle minutes
+takes about a minute while the server wakes up, and the plan has no disk, so
+any account or crate made on the live site is cleared whenever the server
+restarts. Run the site locally for the sqlite3 checks below, since the hosted
+copy has no shell and its database does not stick around.
+
+### Sharing your own machine instead
+
+To hand somebody a link to the copy running on your laptop, open a tunnel in a
+second terminal while `npm start` is running:
 
 ```
 ngrok http 3000
 ```
 
-It prints a `https://....ngrok-free.dev` address that points at your laptop.
-Anyone with the link sees the live site, and the database stays local, so the
-sqlite3 checks below still work while they are browsing.
-
-Two things to know. The link only works while your machine is awake with the
-server running, and the free plan shows a one time warning page where the
-visitor clicks **Visit Site** before the site loads. The address also changes
-every time you restart ngrok.
+The database stays local that way, so the sqlite3 checks work while somebody
+is browsing. The link only works while your machine is awake, the free plan
+shows a one time warning page where the visitor clicks **Visit Site**, and the
+address changes every time you restart ngrok.
 
 ## What the back end does
 
