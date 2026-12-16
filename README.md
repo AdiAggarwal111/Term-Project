@@ -6,6 +6,19 @@ As our team has worked together, the mission behind our cause has developed. We 
 
 Visual Language(css color tokens): background, font family, radius, etc. Only five or six colors.
 
+## Live site
+
+https://orbital-grove-0q5f.onrender.com
+
+Deployed on Render, which reads `render.yaml` for the build command, the start
+command and the session secret, so there is nothing to configure by hand.
+
+Two things about the free plan. The first visit after fifteen idle minutes
+takes about a minute while the server wakes up, and the plan has no disk, so
+any account or crate made on the live site is cleared whenever the server
+restarts. Run the site locally for the sqlite3 checks below, since the hosted
+copy has no shell and its database does not stick around.
+
 ## Running the site
 
 You need Node.js 22 or newer, which you can check with `node -v`. Nothing else
@@ -24,19 +37,6 @@ If port 3000 is already taken, start it somewhere else with
 
 Express renders the Pug templates in `views/` on every request, so a change to
 a template shows up as soon as you refresh.
-
-## Live site
-
-https://orbital-grove-0q5f.onrender.com
-
-Deployed on Render, which reads `render.yaml` for the build command, the start
-command and the session secret, so there is nothing to configure by hand.
-
-Two things about the free plan. The first visit after fifteen idle minutes
-takes about a minute while the server wakes up, and the plan has no disk, so
-any account or crate made on the live site is cleared whenever the server
-restarts. Run the site locally for the sqlite3 checks below, since the hosted
-copy has no shell and its database does not stick around.
 
 ### Sharing your own machine instead
 
